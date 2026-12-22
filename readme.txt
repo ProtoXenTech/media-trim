@@ -3,7 +3,7 @@ Contributors: protoxen
 Donate link: https://protoxen.com/
 Tags: media, media cleaner, clean images, unused images, image cleaner
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 1.0.0
 License: GPLv2 or later

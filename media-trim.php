@@ -1,7 +1,7 @@
 <?php
 /**
- * Plugin Name:       Media Trim
- * Plugin URI:        https://protoxen.com/media-trim/
+ * Plugin Name:       ProtoXen Media Trim
+ * Plugin URI:        https://github.com/ProtoXenTech/media-trim
  * Description:       Ultra-safe, high-performance unused media detector, quarantine manager, and disk space optimizer for WordPress.
  * Version:           1.0.0
  * Requires at least: 6.0
